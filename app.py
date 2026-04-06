@@ -59,7 +59,7 @@ async def translate_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     # Replace 'YOUR_BOT_TOKEN' with the token from BotFather
-    app = Application.builder().token("YOUR_BOT_TOKEN").build()
+    app = Application.builder().token("8514049278:AAGjHdO193im-9Eo4wcvEKzdXlaf7iww88c").build()
 
     app.add_handler(CommandHandler("translate", translate_command))
 
